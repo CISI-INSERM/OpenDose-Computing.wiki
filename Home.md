@@ -17,4 +17,5 @@ _[JCAD2018](https://jcad2018.sciencesconf.org/), Oct.24-26 2018, Lyon, France_
 
 ## Publications
 
-TBD
+* Maxime Chauvin,Gilles Mathieu,Sorina Camarasu-Pop,Axel Bonnet,Manuel Bardiès and Isabelle Perseil: **Enabling Large Scale Data Production for OpenDose with GATE on the EGI Infrastructure**. _To be published_
+
