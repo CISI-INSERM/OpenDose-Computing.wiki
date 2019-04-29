@@ -19,3 +19,11 @@ _[JCAD2018](https://jcad2018.sciencesconf.org/), Oct.24-26 2018, Lyon, France_
 
 * Maxime Chauvin,Gilles Mathieu,Sorina Camarasu-Pop,Axel Bonnet,Manuel Bardiès and Isabelle Perseil: **Enabling Large Scale Data Production for OpenDose with GATE on the EGI Infrastructure**. _To be published_
 
+## Credits/Contributors
+
+Maxime Chauvin (1), Gilles Mathieu (2), Sorina Camarasu-Pop (3), Axel Bonnet (3), Isabelle Perseil (2), Manuel Bardiès (1)
+- (1) CRCT, UMR 1037, Inserm, Université Toulouse III Paul Sabatier, Toulouse, France
+- (2) Inserm, DSI, Coordination de l’Informatique Scientifique, Paris, France
+- (3) CREATIS, CNRS UMR5220, Inserm U1044, INSA-Lyon, Université Lyon 1, Lyon, France
+
+OpenDose-Computing is a specific sub-project of the [OpenDose collaboration](https://doi.org/10.1016/j.ejmp.2017.09.081).
